@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Glory of Black - Capítulos</title>
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+        background: #2E1C0C;
+    }
+
+    .book {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        perspective: 1500px;
+    }
+
+    .cover {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: #D3BE9D;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #000;
+        transform-origin: left;
+        transform: rotateY(0deg);
+        transition: transform 1.5s ease;
+        z-index: 10;
+    }
+
+    .cover h1 {
+        margin-bottom: 40px;
+    }
+
+    .cover button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        background: #8B5E3C;
+        color: #fff;
+    }
+
+    .chapters-container {
+        display: flex;
+        width: 400vw;
+        height: 100vh;
+        transition: transform 0.5s ease;
+        transform: translateX(0);
+        opacity: 0;
+    }
+
+    .chapter {
+        flex: 0 0 100vw;
+        height: 100vh;
+        box-sizing: border-box;
+        padding: 20px;
+        background: #D3BE9D;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        overflow-y: auto;
+    }
+
+    h1 { text-align: center; margin-top: 40px; margin-bottom: 20px; }
+    p { max-width: 800px; text-align: justify; line-height: 1.6; }
+
+    .nav-buttons {
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 20px;
+        opacity: 0;
+        transition: opacity 1s;
+    }
+
+    .nav-buttons.show {
+        opacity: 1;
+    }
+</style>
+</head>
+<body>
+
+<div class="book">
+    <div class="cover" id="cover">
+        <h1>The Glory of Black</h1>
+        <button id="startBtn">Começar Leitura</button>
+    </div>
+
+    <div class="chapters-container" id="container">
+    <div class="chapter">
+        <h1>Capítulo 1— O Guerreiro Esquecido</h1>
+        <p>Após o fim da lendária Guerra Santa, um dos mais temidos guerreiros de todos os tempos decidiu abandonar o caos e recomeçar sua vida em segredo. Seu nome: Black, o guerreiro cuja força marcou eras inteiras.
+<br><br>
+Por muitos anos, Black serviu a diferentes reinos, realizando missões importantes e derrotando inimigos poderosos. Porém, em uma nova missão, ele recebeu um objetivo ousado: capturar o capitão lendário Jack, comandante dos piratas mais perversos. Black sabia que não estava com seu poder completo — e que enfrentá-lo sozinho seria imprudente.
+<br><br>
+Determinado, ele decidiu montar uma equipe capaz de derrotar Jack e seus dez comandantes. Seu primeiro passo foi encontrar um guerreiro do qual ouvira falar há muito tempo. Um antigo mapa o guiava a uma caverna sob a cidade de São Lourenço.
+<br><br>
+Após uma longa jornada pelo mar e perigos incontáveis, Black encontrou a tumba do guerreiro selado. Libertou-o e o recrutou, abrindo caminho para a formação do grupo que ficaria conhecido como Os Dez Proibidos.
+<br><br>
+Seguindo para sua próxima busca, Black viajou entre várias ilhas coletando informações sobre Jack e seus comandantes lendários: Buffalo Bill, Bat Marston, Isaac Newton, Edward Teach, Harry Morgan, Bartolomeu, Billy the Kid, Zorro e Wyatt Earp. Cada um possuía habilidades únicas e mortais.
+<br><br>
+Mesmo sabendo que poderia vencê-los, Black entendia que, sem seus poderes completos, arriscar demais poderia fazê-lo perder o controle — algo perigoso até para ele.
+<br><br>
+Durante essa viagem, Black reencontrou dois parentes antigos: seu irmão Oliver e seu avô Hades, que usava o nome Ray. Após anos separados, os dois o cobraram pela demora em retornar. Black imediatamente os convidou para os Dez Proibidos, mas ambos recusaram.
+<br><br>
+Sabendo bem como manipulá-los, Black ofereceu exatamente o que cada um desejava:
+— Para Ray, uma casa de chá onde poderia beber e vender à vontade.
+— Para Oliver, batalhas fortes e frequentes.
+<br><br>
+Os dois aceitaram na hora.
+<br><br>
+Com eles ao lado, Black seguiu para o famoso Reino das Fadas, em busca de mais um aliado.</p>
+    </div>
+    <div class="chapter">
+        <h1>Capítulo 2— A Princesa e os Segredos de Avalon</h1>
+        <p>No Reino das Fadas, Black encontrou o poderoso Rei das Fadas e pediu sua ajuda. O monarca recusou — governar e proteger as fadas era sua prioridade. Mas Black percebeu outra oportunidade: a irmã do Rei, chamada Helena, que adorava se aventurar.
+<br><br>
+O Rei hesitou, mas Black prometeu protegê-la. Helena, empolgada, aceitou imediatamente.
+<br><br>
+O Rei, desconfiado, questionou Black:
+— Por que devo confiar em alguém que esconde o rosto atrás de uma máscara?
+<br><br>
+Black respondeu calmamente:
+— Você está lendo minha mente agora. Já sabe que não tenho más intenções.
+<br><br>
+Surpreso por ter sido descoberto, o Rei acabou cedendo.
+<br><br>
+Com Helena recrutada, Black partiu com ela para Avalon, onde apresentou seus companheiros. A equipe estava quase completa, mas havia pendências: Oliver queria um adversário forte para lutar, e Ray esperava a prometida casa de chá.
+<br><br>
+Black conversou em particular com o Rei das Fadas e pediu a casa de chá. Para Oliver, ofereceu a si mesmo como adversário.
+<br><br>
+A primeira luta aconteceu logo em seguida. O combate durou apenas um instante: Black derrotou Oliver com um único golpe, afirmando que o irmão estava enfraquecido por causa do velho selo dos clãs.
+<br><br>
+No castelo, o Rei apresentou sua filha, Clara, a Black. Ao vê-la, ele ficou em choque — aquela garota era parte de sua maldição antiga.
+<br><br>
+Clara, filha da líder do clã dos Anjos e da Divindade Suprema, havia sido amaldiçoada a renascer eternamente, sempre se apaixonando por Black e morrendo cinco dias depois. Black carregava a maldição da vida eterna, sempre retornando à vida, mas sem emoções.
+<br><br>
+No passado, Black havia usado Clara em seus planos, manipulando alianças e traindo o clã dos demônios. Agora, desejava quebrar a maldição dela.
+<br><br>
+Ele comentou com o Rei:
+— Sua filha tem um grande poder oculto. Treine-a com magos de elite.
+<br><br>
+Mesmo duvidando, o Rei permitiu — e Clara rapidamente dominou ataques mágicos poderosos.
+<br><br>
+Mais tarde, Black conversou com ela a sós:
+— Preciso que você finja ser a líder dos Dez Proibidos. Não gosto de chamar atenção, e seus inimigos não devem saber que eu comando tudo.
+<br><br>
+Clara aceitou o papel sem hesitar.
+<br><br>
+Então, Black recebeu relatos sobre uma criatura misteriosa: um esqueleto flamejante que aparecia ao anoitecer. Decidido a investigar, ele partiu com sua equipe.</p>
+    </div>
+    <div class="chapter">
+        <h1>Capítulo 3— O Espírito Vingativo</h1>
+        <p>Chegando à região afetada, Black pediu informações ao avô Ray. Ele explicou:
+
+— Isso não é um monstro comum. É uma pessoa possuída pelo Espírito de Vingança — uma entidade formada por toda a emoção negativa acumulada pelas raças.
+<br><br>
+Black sabia que precisava agir rapidamente.
+<br><br>
+Quando o sol se pôs, o guerreiro possuído apareceu: um esqueleto em chamas, tomado por ódio. Black tentou dialogar, mas a criatura não reagiu.
+<br><br>
+— Oliver, teste a força dele. — disse Black.
+<br><br>
+A batalha foi intensa. O espírito demonstrava força e fúria, mas Oliver, ainda que enfraquecido, conseguiu nocauteá-lo com um golpe poderoso.
+<br><br>
+Após a derrota, a forma esquelética desapareceu, revelando um jovem exausto.
+<br><br>
+Black se aproximou.
+<br><br>
+— Posso ajudá-lo a controlar esse espírito. Mas precisa confiar em mim.
+<br><br>
+O guerreiro hesitou, até que Hades se ofereceu para treiná-lo pessoalmente.
+<br><br>
+Com o grupo reunido, Black apresentou Clara como líder dos Dez Proibidos. O guerreiro ficou confuso, mas ouviu Black explicar o objetivo da equipe.
+<br><br>
+— Meu nome é Barry. — disse ele por fim.
+<br><br>
+Ele revelou possuir telecinese e magia estelar, habilidades raras e valiosas.
+<br><br>
+Com Barry oficialmente recrutado, a equipe estava mais próxima de se tornar o grupo lendário que enfrentaria o Capitão Jack e seus comandantes.</p>
+    </div>
+    <div class="chapter">
+        <h1>Capítulo 4 -- o surgimento do amanhecer </h1>
+      <p>Depois de recrutar o Daigo, o novo proibido, Hades e seu neto Oliver decidem treiná-lo. Daigo não consegue controlar a maldição do espírito vingativo, e Clara demonstra preocupação de que ele possa perder o controle durante as batalhas. Eles acham melhor treiná-lo para que ele consiga dominar esse espírito e utilizá-lo em benefício próprio. Começam a ensiná-lo a controlar as emoções negativas e introduzem várias técnicas. Com o tempo, Daigo começa a ter mais controle e acaba despertando alguns poderes novos, como a manipulação e criação de ossos, manipulação de fogo e controle da invocação do gelo do submundo.
+<br><br>
+O treinamento é intenso e Daigo enfrenta muitas dificuldades. Depois de um grande dia de treino, eles percebem que seria melhor dar uma pausa. Enquanto isso, Black ouve falar sobre um reino vizinho que estava causando muitos problemas: Camelot. Esse reino era governado por um rei tirano que tinha dois filhos, Caim e Serena. O rei estava criando conflitos com diversos outros reinos, e Black decide reunir sua equipe para impedir que ele continue causando problemas.
+<br><br>
+No meio da viagem em seu navio, eles encontram Caim. Uma luta se inicia entre os dois, enquanto os companheiros de Black enfrentam os soldados. Black decide desafiar Caim para um confronto direto. Irritado, Caim aceita a luta e acaba despertando um poder oculto, emanando uma energia solar intensa. Black, sentindo essa energia, se lembra de um guerreiro poderoso que enfrentara em tempos antigos. Ele avança com tudo, mas Caim, com poder superior, começa a levar vantagem na luta.
+<br><br>
+Durante o combate, Black vê Zeus em sua mente e desperta uma bênção concedida pelo deus: a Speed Force. Ele começa a se mover em altas velocidades, com uma aura elétrica emanando de seu corpo. Inicialmente, não sabe controlar totalmente o novo poder, mas não desiste. Ele começa a se adaptar e aprender a usar a habilidade no campo de batalha, acertando golpes poderosos. Apesar da superioridade de Caim, Black consegue desviar dos ataques e cria uma estratégia: combina chi e magia, usando todo o impulso e força física, ativando seus poderes demoníacos e desferindo um soco tão poderoso que deixa Caim desacordado por um minuto.
+<br><br>
+Caim, por não ter experiência em controlar seu novo poder, gasta muita energia, e a luta começa a favorecer Black. Eventualmente, Caim foge estrategicamente de volta para o reino de Camelot. Antes de partir, Black oferece a ele uma vaga entre os Dez Proibidos, mas Caim recusa, dizendo que nunca se juntaria a um grupo de "inúteis" como eles.
+<br><br>
+Ao retornar a Camelot, Caim informa seu pai, que fica extremamente irritado, chamando-o de fracassado. O rei decreta que Caim será banido do reino até conseguir capturar os Dez Proibidos. Ele envia Serena e seu irmão para ajudá-lo nessa missão, instruindo Serena a ajudá-lo a capturar os proibidos o mais rápido possível, sem interferir em seus planos. Serena questiona por que deveria ajudar um fracassado, mas o rei garante que, com o novo poder de Caim e seu controle impressionante das habilidades, eles têm chances reais de sucesso.
+<br><br>
+Caim fica um pouco desanimado, mas seu tio o conforta, lembrando que ele é talentoso. Mesmo após despertar um poder incrível no meio da luta, ele conseguiu enfrentar um guerreiro formidável. Agora, eles partem em busca da missão de capturar os Dez Proibidos, mas antes disso decidem coletar o máximo de informações possível e planejar cuidadosamente como derrotar essa nova organização.</p>
+    </div>
+</div>
+
+<div class="nav-buttons" id="navButtons">
+    <button id="prev">◀ Anterior</button>
+    <button id="next">Próximo ▶</button>
+</div>
+
+<script>
+    const cover = document.getElementById('cover');
+    const startBtn = document.getElementById('startBtn');
+    const container = document.getElementById('container');
+    const navButtons = document.getElementById('navButtons');
+    const chapters = document.querySelectorAll('.chapter');
+    let currentIndex = 0;
+
+    startBtn.addEventListener('click', () => {
+        // anima a capa abrindo
+        cover.style.transform = 'rotateY(-120deg)';
+        cover.style.transition = 'transform 1.5s ease';
+        // mostra os capítulos após a animação
+        setTimeout(() => {
+            container.style.opacity = 1;
+            navButtons.classList.add('show');
+            cover.style.display = 'none'; // remove a capa
+        }, 1500);
+    });
+
+    function updateSlide() {
+        container.style.transform = `translateX(-${currentIndex * 100}vw)`;
+    }
+
+    document.getElementById('next').addEventListener('click', () => {
+        if (currentIndex < chapters.length - 1) currentIndex++;
+        updateSlide();
+    });
+
+    document.getElementById('prev').addEventListener('click', () => {
+        if (currentIndex > 0) currentIndex--;
+        updateSlide();
+    });
+
+    // Swipe mobile
+    let startX = 0;
+    container.addEventListener('touchstart', e => { startX = e.touches[0].clientX; });
+    container.addEventListener('touchend', e => {
+        let endX = e.changedTouches[0].clientX;
+        if (startX - endX > 50 && currentIndex < chapters.length - 1) currentIndex++;
+        else if (endX - startX > 50 && currentIndex > 0) currentIndex--;
+        updateSlide();
+    });
+</script>
+
+</body>
+</html>
